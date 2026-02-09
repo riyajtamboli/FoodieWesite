@@ -1,0 +1,43 @@
+[
+  {
+    "name": "Chiken Roll",
+    "img": "Images/chicken-roll.png",
+    "price": 299
+  },
+  {
+    "name": "Nonveg Burger",
+    "img": "Images/burger.png",
+    "price": 149
+  },
+  {
+    "name": "fried chicken",
+    "img": "Images/fried-chicken.png",
+    "price": 249
+  },
+  {
+    "name": "Lasagana",
+    "img": "Images/lasagna.png",
+    "price": 319
+  },
+  {
+    "name": "Pizza",
+    "img": "Images/pizza.png",
+    "price": 129
+  },
+  {
+    "name": "Sandwich",
+    "img": "Images/sandwich.png",
+    "price": 229
+  },
+{
+    "name": "Spaghetti",
+    "img": "Images/spaghetti.png",
+    "price": 229
+  },
+{
+    "name": "Spring roll",
+    "img": "Images/spring-roll.png",
+    "price": 229
+  }
+  
+]
